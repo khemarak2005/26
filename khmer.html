@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Calculator</title>
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+</head>
+<body>
+<!-- SCORE CALCULATOR -->
+    <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDark" aria-controls="offcanvasDark">
+            ☰ មឺនុយ
+        </button>
+    </div>
+</nav>
+<div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDark" aria-labelledby="offcanvasDarkLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkLabel">ការកំណត់</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+
+    <div class="offcanvas-body">
+        <ul class="navbar-nav">
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">ទំព័រដើម</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="./cam.html">ពិន្ទុ</a>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                    ភាសា
+                </a>
+                <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="#">ខ្មែរ</a></li>
+                    <li><a class="dropdown-item" href="./index.html">អង់គ្លេស</a></li>
+                    
+                </ul>
+            </li>
+    </div>
+</div>
+<div class="top-right-buttons">
+  <button class="ab-btn" onclick="location.href='./khmer.html'">វិទ្យាសាស្ដ្រពិត</button>
+  <button class="ab-btn" onclick="location.href='./khmer2.html'">វិទ្យាសាស្ដ្រសង្គម</button>
+</div>
+
+
+<center>
+    <h1>ពិន្ទុបាក់ឌុប</h1>
+    <form id="scoreForm">
+        <div class="grade-box">
+            <label for="math">គណិត:</label>
+            <input id="math" class="score-input" type="text">
+            <div id="grade_math" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="khmer">អក្សរសាស្ដ្រខ្មែរ:</label>
+            <input id="khmer" class="score-input" type="text">
+            <div id="grade_khmer" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Chemistry">គីមីវិទ្យា:</label>
+            <input id="Chemistry" class="score-input" type="text">
+            <div id="grade_chemistry" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Physics">រូបវិទ្យា:</label>
+            <input id="Physics" class="score-input" type="text">
+            <div id="grade_physics" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="Biology">ជីវ:វិទ្យា:</label>
+            <input id="Biology" class="score-input" type="text">
+            <div id="grade_biology" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="History">ប្រវត្តិវិទ្យា:</label>
+            <input id="History" class="score-input" type="text">
+            <div id="grade_history" class="grade-output"></div>
+        </div>
+
+        <div class="grade-box">
+            <label for="English">ភាសាអង់គ្លេស:</label>
+            <input id="English" class="score-input" type="text">
+            <div id="grade_english" class="grade-output"></div>
+        </div>
+
+        <button type="button" onclick="submitScore()">គណនា</button><br><br>
+        <p id="totalScore">ពិន្ទុសរុប: </p>
+        <p id="finalGrade">និទ្ទេស: </p>
+    </form>
+</center>
+<script src="khmer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

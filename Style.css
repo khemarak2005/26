@@ -1,0 +1,243 @@
+body {
+    background: #8ca0e0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg, #56e95d, #b9bfdb, #e973e3, #a4a590);
+    background-size: 800% 800%;
+    animation: gradientAnimation 20s ease infinite;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+h1 {
+    font-size: 40px;
+     font-weight: bold;
+    color: #002b7f;
+    text-shadow: 1px 1px 2px #aaa;
+    font-family: 'Times New Roman', Times, serif;
+}label{
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grade-box {
+    width: 350px;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #4a4be7;
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.score-input {
+    width: 120px;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 2px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.grade-output {
+    width: 40px;
+    font-weight: bold;
+    font-size: 22px;
+    text-align: right;
+}
+
+button {
+    width: 200px;
+    padding: 12px;
+    background: #0a54df;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0034c7;
+}
+
+#totalScore, #finalGrade {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 5pxa;
+    background: #ffffffbb;
+    padding: 12px;
+    border-radius: 10px;
+    height: auto;
+    width: fit-content;
+}
+
+/* ===== Title Animation ===== */
+h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+    animation: fadeIn 2s ease;
+}
+
+/* @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); } */
+/* } */
+
+/* ===== Form Container ===== */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    width: 350px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(221, 210, 210, 0.1);
+    animation: floatBox 4s ease-in-out infinite;
+}/* ===== BACK BUTTON ===== */
+.back-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #ffffff;        /* White button */
+    color: #d16060;                /* Dark text */
+    font-size: 18px;
+    border-radius: 8px;
+    border: 2px solid #ddd;     /* Light border */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #f5f5f5;        /* Slight grey on hover */
+    border-color: #ccc;
+    transform: translateX(-3px);
+}
+@media (max-width: 600px) {
+
+    /* Make form smaller and centered */
+    form {
+        width: 90%;
+        padding: 25px 15px;
+    }
+
+    /* Title */
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    /* Grade box layout */
+    .grade-box {
+        width: 100%;
+        padding: 10px;
+        flex-direction: column;   /* Stack label + input vertically */
+        align-items: flex-start;
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    /* Label text */
+    .grade-box label {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    /* Input size */
+    .score-input {
+        width: 100%;
+        font-size: 18px;
+        padding: 10px;
+        text-align: left;
+    }
+
+    /* Grade output size */
+    .grade-output {
+        margin-top: 5px;
+        font-size: 20px;
+    }
+
+    /* Total button */
+    button {
+       width: 200px;
+    padding: 12px;
+    background: #0a54df;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+    }
+
+    /* Total score & final grade */
+    #totalScore, #finalGrade {
+        font-size: 20px;
+        width: 100%;
+    }
+
+    /* Offcanvas menu size fix */
+    .offcanvas {
+        width: 230px;
+    }
+
+}/* Top Right Buttons */
+.top-right-buttons {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    display: flex;
+    gap: 8px;
+    z-index: 1000;
+}
+
+.ab-btn {
+    width: 100px;        /* SMALL BUTTON */
+    height: 30px;
+    background: #2d4dcc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.2);
+}
+
+.top-right-buttons {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+}
+.ab-btn {
+  padding: 8px 12px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.ab-btn:hover {
+  background-color: #0056b3;
+}
